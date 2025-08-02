@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GreenHome IoT Dashboard</title>
+
+  <style>
+    /* Reset & base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f9f1;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Dashboard layout */
+    .dashboard {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card h2 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    /* Chart section */
+    .chart-area {
+      width: 90%;
+      max-width: 800px;
+      margin-top: 40px;
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #4CAF50;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌿 GreenHome IoT Dashboard</h1>
+    <p>Real-Time Greenhouse Monitoring</p>
+  </header>
+
+  <main class="dashboard">
+    <div class="card temperature">
+      <h2>🌡️ Temperature</h2>
+      <p id="temp-value">-- °C</p>
+    </div>
+
+    <div class="card humidity">
+      <h2>💧 Humidity</h2>
+      <p id="humidity-value">-- %</p>
+    </div>
+
+    <div class="card soil">
+      <h2>🌱 Soil Moisture</h2>
+      <p id="soil-value">-- %</p>
+    </div>
+
+    <div class="chart-area">
+      <h2>📈 Sensor Data Chart</h2>
+      <canvas id="sensorChart"></canvas>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GreenHome IoT | Built with ❤️</p>
+  </footer>
+
+  <!-- Chart.js for future graphing -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>
